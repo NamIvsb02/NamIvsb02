@@ -1,53 +1,118 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=220&section=header&text=Code.%20Build.%20Ship.&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20%26%20Mobile%20Developer%20%C2%B7%20Can%20Tho%2C%20Vietnam&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=120&section=header" width="100%" />
 
 <p align="center">
-  <a href="https://www.facebook.com/YOUR_FACEBOOK"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=NamIvsb02&style=flat-square&color=6366F1&label=Profile+views" />
-</p>
-
-### `~/about-me`
-
-I'm an aspiring **Full-stack Developer** with a growing interest in **Mobile Development**. I'm passionate about building modern, user-friendly applications that solve real-world problems.
-
-I'm particularly interested in integrating **AI into the software development lifecycle** — from exploring ideas and designing systems to writing clean code, debugging, reviewing code, and improving development productivity.
-
-```js
-const nam = {
-  location:   "Can Tho, Vietnam 📍",
-  role:       "Aspiring Full-stack Developer",
-  learning:   ["React.js", "React Native"],      // 🌱
-  interests:  ["Full-stack", "Mobile", "AI-assisted development"],
-  principles: ["scalable", "reliable", "maintainable"],
-  motto:      () => "Always learning, experimenting, and building something new 🚀",
-};
-```
-
-### `~/tech-stack`
-
-| Area | Stack |
-| :--- | :--- |
-| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Mobile** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=fastapi&logoColor=white) |
-| **Database & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
-| **API Testing & Docs** | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white) |
-| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white) |
-
-### `~/github-stats`
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NamIvsb02&theme=tokyonight" width="100%" />
+  <a href="https://github.com/NamIvsb02">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=34&duration=2200&pause=1200&color=0EA5E9&center=true&vCenter=true&width=720&height=70&lines=Hi+there!+I%27m+Nam;Hi+there!+I%27m+https%3A%2F%2FNam.com" alt="Hi there! I'm Nam" />
+  </a>
+  <br />
+  <b>Full-stack &amp; Mobile Developer · Can Tho, Vietnam</b>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NamIvsb02&theme=tokyonight" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NamIvsb02&theme=tokyonight" height="165" />
+  📞 <b>0386866343</b> &nbsp;|&nbsp; 📍 Can Tho, Vietnam &nbsp;|&nbsp; ✉️ <a href="mailto:namhn0912@gmail.com">namhn0912@gmail.com</a>
+  <br />
+  🌐 Portfolio: <a href="#">Coming soon</a> <!-- TODO: thay # bằng link portfolio -->
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=NamIvsb02&theme=tokyonight&hide_border=true" />
+  <img src="https://komarev.com/ghpvc/?username=NamIvsb02&style=flat-square&color=0EA5E9&label=Profile+views" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=110&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:6366F1&height=4" width="100%" />
+
+## 👋 About Me
+
+I'm an aspiring **Full-stack Developer** with a growing interest in **Mobile Development**. I love building modern, user-friendly applications that solve real-world problems.
+
+I'm particularly interested in integrating **AI into the software development lifecycle** — from exploring ideas and designing systems to writing clean code, debugging, reviewing code, and improving productivity.
+
+- 📍 Based in Can Tho, Vietnam
+- 🎓 Software Engineering student at Can Tho University (K49)
+- 🌱 Currently learning **React.js** & **React Native**
+- 🤖 Exploring AI-assisted development workflows
+- 🚀 Always learning, experimenting, and building something new
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:6366F1&height=4" width="100%" />
+
+## 🛠️ Tech Stack
+
+| Category | Icons | Technologies |
+| :--- | :---: | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,html,css" height="36" /> | JavaScript, HTML5, CSS3 |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vue,vite,tailwind" height="36" /> | React.js, Vue.js, Vite, React Router, Tailwind CSS |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=react" height="36" /> | React Native, Expo |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" height="36" /> | Node.js, Express.js, REST API |
+| **Database & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,redis" height="36" /> | PostgreSQL, MongoDB, Supabase, Redis |
+| **API Testing & Docs** | <img src="https://skillicons.dev/icons?i=postman" height="36" /> | Postman, Swagger, OpenAPI, Zod |
+| **Tools & Workflow** | <img src="https://skillicons.dev/icons?i=docker,git,github,vscode" height="36" /> | Docker, Git, GitHub, VS Code, Antigravity |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:6366F1&height=4" width="100%" />
+
+<h2 align="center">📌 Selected Projects</h2>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/NamIvsb02/RoadStudy_Project">
+        <img src="https://opengraph.githubassets.com/1/NamIvsb02/RoadStudy_Project" width="100%" />
+      </a>
+      <h3>RoadStudy</h3>
+      <sub>WEB APP · TEAM PROJECT</sub><br />
+      <!-- TODO: mô tả ngắn -->
+      Short description of the project goes here.<br /><br />
+      <sub>JavaScript · React · Vite</sub><br />
+      <a href="https://github.com/NamIvsb02/RoadStudy_Project">↗ Repository</a> ·
+      <a href="https://road-study-project.vercel.app">↗ Live demo</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/NamIvsb02/OrcLibis">
+        <img src="https://opengraph.githubassets.com/1/NamIvsb02/OrcLibis" width="100%" />
+      </a>
+      <h3>OrcLibis</h3>
+      <sub>WEB APP</sub><br />
+      <!-- TODO: mô tả ngắn -->
+      Short description of the project goes here.<br /><br />
+      <sub>Vue.js</sub><br />
+      <a href="https://github.com/NamIvsb02/OrcLibis">↗ Repository</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/NamIvsb02/WordScape">
+        <img src="https://opengraph.githubassets.com/1/NamIvsb02/WordScape" width="100%" />
+      </a>
+      <h3>WordScape</h3>
+      <sub>PROJECT</sub><br />
+      <!-- TODO: mô tả ngắn -->
+      Short description of the project goes here.<br /><br />
+      <sub>Tech stack</sub><br />
+      <a href="https://github.com/NamIvsb02/WordScape">↗ Repository</a>
+    </td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:6366F1&height=4" width="100%" />
+
+### 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/NamIvsb02"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.facebook.com/YOUR_FACEBOOK"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:namhn0912@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center"><i>Build practical things. Learn continuously. Ship with care.</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:6366F1&height=4" width="100%" />
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NamIvsb02&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=0EA5E9&icon_color=6366F1&text_color=C9D1D9&ring_color=0EA5E9" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NamIvsb02&layout=compact&hide_border=true&bg_color=0D1117&title_color=0EA5E9&text_color=C9D1D9" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=NamIvsb02&hide_border=true&background=0D1117&ring=0EA5E9&fire=6366F1&currStreakLabel=0EA5E9&sideLabels=0EA5E9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=110&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" />
