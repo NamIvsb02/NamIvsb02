@@ -1,11 +1,5 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=120&section=header" width="100%" />
-
 <p align="center">
-  <a href="https://github.com/NamIvsb02">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=34&duration=2200&pause=1200&color=0EA5E9&center=true&vCenter=true&width=720&height=70&lines=Hi+there!+I%27m+Nam;Hi+there!+I%27m+https%3A%2F%2FNam.com" alt="Hi there! I'm Nam" />
-  </a>
-  <br />
-  <b>Full-stack &amp; Mobile Developer · Can Tho, Vietnam</b>
+  <img src="./assets/header.svg" width="100%" alt="Hi there! I am Nam" />
 </p>
 
 <p align="center">
@@ -77,7 +71,7 @@ I'm particularly interested in integrating **AI into the software development li
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/NamIvsb02/WordScape">
-        <img src="https://opengraph.githubassets.com/1/NamIvsb02/WordScape" width="100%" />
+        <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:6366F1&height=170&text=WordScape&fontSize=36&fontColor=ffffff" width="100%" />
       </a>
       <h3>WordScape</h3>
       <sub>PROJECT</sub><br />
@@ -107,12 +101,12 @@ I'm particularly interested in integrating **AI into the software development li
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NamIvsb02&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=0EA5E9&icon_color=6366F1&text_color=C9D1D9&ring_color=0EA5E9" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NamIvsb02&layout=compact&hide_border=true&bg_color=0D1117&title_color=0EA5E9&text_color=C9D1D9" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NamIvsb02&theme=tokyonight" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NamIvsb02&theme=tokyonight" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=NamIvsb02&hide_border=true&background=0D1117&ring=0EA5E9&fire=6366F1&currStreakLabel=0EA5E9&sideLabels=0EA5E9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D" />
+  <img src="https://streak-stats.demolab.com?user=NamIvsb02&hide_border=true&background=1A1B27&ring=0EA5E9&fire=6366F1&currStreakLabel=0EA5E9&sideLabels=0EA5E9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=110&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" />
